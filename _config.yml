@@ -1,0 +1,8 @@
+title: Agile Design llc
+description: Ship software 4–6x faster than regular AI — and keep pulling away past 50K+ lines. From-scratch .NET & TypeScript builds, AI & legacy rescues, Agile process organization, and DigitalWorker AI engineering tools.
+url: https://agiledesignlab.com
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
