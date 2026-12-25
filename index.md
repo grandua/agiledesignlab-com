@@ -10,13 +10,13 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
     <div class="hero-card">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow-pill">Agile Design llc · New York, NY · Engineering &amp; AI Tools</div>
-          <h1 class="hero-title">Ship Software <span>4–6× Faster</span> Than Regular AI on Day One — and Keep Pulling Away After 12 Months</h1>
+          <div class="eyebrow-pill">Agile Design llc · New York, NY · Software Engineering &amp; AI Tools</div>
+          <p class="hero-mission">Saving the world from spaghetti code.</p>
+          <h1 class="hero-title">We Build &amp; Rescue Software That Becomes <span>4–6× Faster</span> to Change — and Keeps Pulling Away Past 50K+ Lines</h1>
           <div class="hero-callout">
-            <p><strong>DigitalWorker</strong> is a team of AI coding agents and a read-only AI code reviewer for GitHub that build and evolve clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong> (<a href="#speed-receipts" data-cta="jump_to_speed_receipts" data-location="header">production-rate math</a>). Tight Agile engineering loops — just-enough upfront design, test-first implementation, and continuous ~100-item review and refactoring — keep every business rule in one place, <strong>prevent AI slop, and untangle legacy spaghetti</strong>.</p>
+            <p><strong>Agile Design llc</strong> is a New York software engineering firm and AI toolmaker. We deliver done-for-you <code>.NET + TypeScript</code> builds, AI-code and legacy rescues, and practical Agile processes — and we built <strong>DigitalWorker</strong>, the AI coding agent and read-only PR reviewer that enforce the same engineering discipline automatically.</p>
             <p><strong>Proven on real production systems — not toy demos:</strong> ~104K lines and ~6,300 automated tests across two production systems in one year — <strong>AI wrote the code and tests, virtually none by hand.</strong></p>
           </div>
-          <p class="hero-tagline">Saving the world from spaghetti code.</p>
           <div class="hero-actions">
             <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-pri" data-cta="book_scoping_call" data-location="header">Book a Free 15-min Scoping Call</a>
             <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="try_dw_free" data-location="header">Try DigitalWorker Free</a>
@@ -83,10 +83,13 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
   </div>
 </section>
 
-<!-- OVERVIEW VIDEO -->
+<!-- OVERVIEW VIDEO & DIGITALWORKER INTRO -->
 <section class="band">
   <div class="container">
     <div class="band-box band-box--subtle">
+      <div class="eyebrow">How We Do It · Flagship Platform</div>
+      <h2 style="margin-bottom:10px;">Powered by DigitalWorker — 4–6× Faster Than Regular AI on Day One</h2>
+      <p style="color:#334155; margin-bottom:16px;"><strong>DigitalWorker</strong> is a team of AI coding agents and a read-only AI code reviewer for GitHub that build and evolve clean software of any size — <strong>4–6× faster than regular AI on day one, pulling further ahead by month 12</strong> (<a href="#speed-receipts" data-cta="jump_to_speed_receipts" data-location="header">production-rate math</a>). Tight Agile engineering loops — just-enough upfront design, test-first implementation, and continuous ~100-item review and refactoring — keep every business rule in one place, <strong>prevent AI slop, and untangle legacy spaghetti</strong>.</p>
       <div class="dw-section-card" style="margin:0;">
         <div class="dw-card-title">Overview Video — 4–6× Faster on Day One, Pulling Away by Month 12</div>
         <div class="dw-card-media">
@@ -412,8 +415,15 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div>
           <div class="eyebrow">07 · About Agile Design llc</div>
           <h2>New York Engineering Firm &amp; AI Toolmaker</h2>
-          <p><strong>Agile Design llc</strong> is a New York, NY agile software engineering company specializing in complex line-of-business systems, financial and accounting domains, enterprise architecture, and AI engineering tools.</p>
-          <p>We pioneered LINQ to OLAP cubes with our open-source <strong>SSAS Entity Framework Provider</strong> — earning granted <strong>US Patent #9,355,143</strong> — and today build and operate the <strong>DigitalWorker</strong> product line (DigitalWorker Agent, read-only DigitalWorker Reviewer, and Encapsulate CLI) alongside done-for-you engineering delivery.</p>
+          <p>Based in <strong>New York, NY</strong>, <strong>Agile Design llc</strong> grew out of hands-on agile software engineering for complex line-of-business, financial, and accounting systems. We pioneered strongly typed LINQ-to-OLAP querying with our open-source <strong>SSAS Entity Framework Provider</strong> — earning granted <strong>US Patent #9,355,143</strong>.</p>
+          <p>When AI coding arrived and started multiplying spaghetti code at machine speed, we turned the same engineering discipline into the <strong>DigitalWorker</strong> product line (DigitalWorker Agent, read-only DigitalWorker Reviewer, and Encapsulate CLI), which now powers both our own client delivery and self-serve teams on GitHub.</p>
+          <h3 style="font-size:15.5px; margin:16px 0 8px;">What We Value</h3>
+          <ul class="values-list">
+            <li><strong>Clean structure is speed:</strong> Business rules live in one place behind clear boundaries — whether written by engineers or AI — so changes stay fast past 50K+ lines.</li>
+            <li><strong>Audit first, never blind rewrites:</strong> Bounded diagnostics (<code>$950</code> / <code>$2,800</code>), safety-net tests, and incremental modernization — never open-ended retainers or risky ground-up restarts.</li>
+            <li><strong>Zero vendor lock-in &amp; honest trade-offs:</strong> Every diagnostic report and SOW is yours to keep; we show real PRs, live repos, and math instead of hype.</li>
+            <li><strong>Human judgment, AI execution:</strong> AI handles the heavy lifting under enforced checklists; experienced engineers steer design decisions and own the outcome.</li>
+          </ul>
           <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer">view leadership profile, CV &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
         </div>
 
