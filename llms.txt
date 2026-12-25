@@ -1,0 +1,36 @@
+# Agile Design llc
+
+> Company website: https://agiledesignlab.com/
+> Location: New York, NY
+> Contact email: info@agiledigitalworker.com
+> Free scoping call: https://cal.com/digitalworker/scoping-call
+> Product site (free trial, no card): https://agiledigitalworker.com/
+> Leadership (personal profile & CV): https://sergey.agiledesignlab.com/
+> Patent: US Patent #9,355,143
+
+## Overview
+Agile Design llc is a New York, NY software engineering firm and AI toolmaker specializing in from-scratch .NET & TypeScript builds, AI-code & legacy rescues, Agile & semi-Agile software process organization, and the DigitalWorker AI engineering toolset.
+
+Core promise: Ship software 4–6× faster than regular AI on day one — and keep pulling away past 50K+ lines.
+
+## Pages
+- Home (Overview, Speed Receipts, Risks, Services, Capabilities, About & Contact): https://agiledesignlab.com/
+- Products (DigitalWorker Agent, DW Reviewer, Encapsulate CLI, Trello MCP Server, SSAS EF Provider): https://agiledesignlab.com/products/
+- Portfolio & Case Studies: https://agiledesignlab.com/portfolio/
+
+## Case Studies
+- DigitalWorker Agent — Ticket to Clean, Tested PR: https://agiledesignlab.com/portfolio/digitalworker-agent/
+- DigitalWorker Reviewer — AI Pull Request Review (read-only, zero write access): https://agiledesignlab.com/portfolio/digitalworker-reviewer/
+- Encapsulate CLI — Free Local C# Code Smell Detector: https://agiledesignlab.com/portfolio/encapsulate-cli/
+- Trello MCP Server for AI Agents (12 Typed JSON-RPC Tools): https://agiledesignlab.com/portfolio/trello-mcp-server/
+- SSAS Entity Framework Provider (LINQ for SSAS, US Patent #9,355,143): https://agiledesignlab.com/portfolio/ssas-entity-framework-provider/
+
+## Services & Offers
+- 15-min Done-for-You Scoping Call: Free — https://cal.com/digitalworker/scoping-call
+- 48-Hour Single-Module AI Code & Architecture Triage: $950 fixed (100% credited within 60 days, portable report & SOW, scoped Actionability Refund Guarantee)
+- 5-Day AI-Codebase & Architecture Diagnostic + 1 Live Pilot Fix: $2,800 fixed (100% credited within 60 days, portable report & SOW, scoped Actionability Refund Guarantee)
+- From-Scratch (0-to-1) Builds & Line-of-Business .NET + TypeScript Solutions: Custom / Sprint
+- AI Integration & Agent Readiness Audit / Sprint (MCP, RAG, LLMs, VLMs, LLM evals): Custom / Sprint (1–2 weeks)
+- Legacy Rescue, Architecture Advisory & Technical Leadership: Custom / Sprint
+- Agile & Semi-Agile Software Process Organization (Kanban, eXtreme Programming / XP, Scrum): Custom / Sprint
+- DigitalWorker Agent / Reviewer Onboarding: Contact (self-serve free trial at https://agiledigitalworker.com/)
