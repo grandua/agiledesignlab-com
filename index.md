@@ -420,7 +420,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <h3 style="font-size:15.5px; margin:16px 0 8px;">What We Value</h3>
           <ul class="values-list">
             <li><strong>Clean structure is speed:</strong> Business rules live in one place behind clear boundaries — whether written by engineers or AI — so changes stay fast past 50K+ lines.</li>
-            <li><strong>Audit first, never blind rewrites:</strong> Bounded diagnostics (<code>$950</code> / <code>$2,800</code>), safety-net tests, and incremental modernization — never open-ended retainers or risky ground-up restarts.</li>
+            <li><strong>Audit first, not blind rewrites:</strong> Bounded diagnostics (<code>$950</code> / <code>$2,800</code>), safety-net tests, and incremental modernization — not open-ended retainers or risky ground-up restarts.</li>
             <li><strong>Zero vendor lock-in &amp; honest trade-offs:</strong> Every diagnostic report and SOW is yours to keep; we show real PRs, live repos, and math instead of hype.</li>
             <li><strong>Human judgment, AI execution:</strong> AI handles the heavy lifting under enforced checklists; experienced engineers steer design decisions and own the outcome.</li>
           </ul>
