@@ -14,7 +14,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <p class="hero-mission">Saving the world from spaghetti code.</p>
           <h1 class="hero-title">We Build &amp; Rescue Software That Becomes <span>4–6× Faster</span> to Change — and Keeps Pulling Away Past 50K+ Lines</h1>
           <div class="hero-callout">
-            <p><strong>Agile Design llc</strong> is a New York software engineering firm and AI toolmaker. We deliver done-for-you <code>.NET + TypeScript</code> builds, AI-code and legacy rescues, and practical Agile processes — and we built <strong>DigitalWorker</strong>, the AI coding agent and read-only PR reviewer that enforce the same engineering discipline automatically.</p>
+            <p><strong>Agile Design llc</strong> is a New York software engineering firm and AI toolmaker. We deliver done-for-you <code>.NET + TypeScript</code> builds, AI-code and legacy rescues, and practical Agile processes — and we built <strong>DigitalWorker</strong>, the AI coding agent and read-only pull-request (PR) reviewer that enforce the same engineering discipline automatically.</p>
             <p><strong>Proven on real production systems — not toy demos:</strong> ~104K lines and ~6,300 automated tests across two production systems in one year — <strong>AI wrote the code and tests, virtually none by hand.</strong></p>
           </div>
           <div class="hero-actions">
@@ -28,7 +28,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             <a href="mailto:info@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">info@agiledigitalworker.com</a>
           </p>
         </div>
-
         <div class="hero-visual">
           <div class="red-cube-frame">
             <img src="{{ '/assets/images/RedCubeNYC.jpg' | relative_url }}" alt="Isamu Noguchi's Red Cube sculpture in Lower Manhattan, New York">
@@ -40,7 +39,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
               <div class="lbl">Faster vs. regular AI</div>
             </div>
             <div class="micro-stat">
-              <div class="val">~104K LOC</div>
+              <div class="val">~104K lines</div>
               <div class="lbl">~6,300 tests · 2 prod apps</div>
             </div>
             <div class="micro-stat">
@@ -54,7 +53,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           </div>
         </div>
       </div>
-
       <!-- 3 NUMBERED RED PILLARS -->
       <div class="pillars-grid">
         <div class="pillar-card">
@@ -62,21 +60,21 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             <span class="pillar-badge">1</span>
             <h3>AI Engineering Products</h3>
           </div>
-          <p>DigitalWorker Agent (ticket to clean, tested PR), read-only DW Reviewer (~100-item PR audit), Encapsulate CLI, and open-source .NET tools.</p>
+          <p>DigitalWorker Agent (task ticket to clean, tested code change), read-only DigitalWorker Reviewer (~100-item pull-request audit), Encapsulate command-line tool (CLI), and open-source <code>.NET</code> tools.</p>
         </div>
         <div class="pillar-card">
           <div class="pillar-head">
             <span class="pillar-badge">2</span>
             <h3>Done-for-You Delivery</h3>
           </div>
-          <p>From-scratch <code>.NET + TypeScript</code> builds, AI-code &amp; legacy rescues, MCP/RAG integrations, and bounded fixed-scope diagnostics.</p>
+          <p>From-scratch <code>.NET + TypeScript</code> builds, AI-code &amp; legacy rescues, AI tool &amp; private document-search integrations, and bounded fixed-scope diagnostics.</p>
         </div>
         <div class="pillar-card">
           <div class="pillar-head">
             <span class="pillar-badge">3</span>
             <h3>Agile Process &amp; Architecture</h3>
           </div>
-          <p>Clean Architecture, Rich Domain Models, test-first TDD, and low-ceremony Kanban / XP / Scrum delivery tuned to your team.</p>
+          <p>Clean, modular structure where business rules live in one place, automated tests written before coding, and lightweight delivery processes (Kanban, Scrum, eXtreme Programming) tuned to your team.</p>
         </div>
       </div>
     </div>
@@ -97,7 +95,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             <img src="https://agiledigitalworker.com/Videos/DW-intro.png" alt="DigitalWorker overview video — watch on YouTube">
           </a>
         </div>
-        <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube →</a></div>
+        <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, cleanup (refactoring), and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers clean, tested pull requests (PRs), and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube →</a></div>
       </div>
       <blockquote class="dw-blockquote-primary" style="margin-bottom:0;">
         <p style="margin:0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, <strong>even frontier models</strong> on max thinking <strong>default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time</strong> — in a peer-reviewed study of 39 production codebases, messy code carried <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:5" target="_blank" rel="noopener noreferrer" data-cta="view_research_paper" data-location="proof_strip_callout"><strong>15× more defects</strong></a>. Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" rel="noopener noreferrer" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads →</a></p>
@@ -119,9 +117,9 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <table>
             <thead>
               <tr>
-                <th>Baseline <em>(1 dev, 5-mo greenfield: ~53K net-final LOC ÷ 100 days = <strong>530 LOC/day</strong>)</em></th>
+                <th>Baseline <em>(1 dev, 5-mo brand-new build: ~53K net-final lines of code (LOC) ÷ 100 days = <strong>530 lines/day</strong>)</em></th>
                 <th class="num">Modeled pace</th>
-                <th class="num">DW advantage</th>
+                <th class="num">DigitalWorker advantage</th>
               </tr>
             </thead>
             <tbody>
@@ -136,15 +134,14 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
                 <td class="num"><strong>4.20× faster</strong></td>
               </tr>
               <tr>
-                <td><strong>Regular AI</strong> <em>(METR's 19%-slower mature-repo result)</em></td>
+                <td><strong>Regular AI</strong> <em>(METR AI evaluation study's 19%-slower mature-codebase result)</em></td>
                 <td class="num">84 lines/day</td>
                 <td class="num"><strong>6.31× faster</strong></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p><small>Modeled benchmark comparison — not a lab RCT. By month 5 at ~53K LOC the repo reached mature-project scale, so bracketing Cui et al. (+26%) and METR (−19% mature-repo) spans both early and mature AI benchmarks. <strong>Judge it on a clean module or greenfield ticket</strong> (~2 min setup, free trial, no card) — and compare <strong>your hands-on time to a mergeable PR</strong>, not first-draft typing speed.</small></p>
-
+        <p><small>Modeled benchmark comparison — not a lab randomized controlled trial (RCT). By month 5 at ~53K lines of code the codebase reached mature-project scale, so bracketing Cui et al. (+26%) and METR (−19% mature-repo AI evaluation study) spans both early and mature AI benchmarks. <strong>Judge it on a clean module or brand-new ticket</strong> (~2 min setup, free trial, no card) — and compare <strong>your hands-on time to a mergeable pull request</strong>, not first-draft typing speed.</small></p>
         <div class="dw-accordion-group">
           <details data-details-id="why_530_lines_day_isnt_ai_slop_anti_garbage_receipts">
             <summary><span class="dw-tag">Receipts</span> Why 530 lines/day isn't AI slop — the anti-garbage receipts<span class="dw-chev"></span></summary>
@@ -152,13 +149,13 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
               <li><strong>Happy users in production</strong> — ~104K lines &amp; ~6,300 tests <strong>built concurrently by one of our developers</strong> across two real commercial systems in one year, not toy benchmarks.</li>
               <li><strong>Built from 1 ticket, open-source &amp; live on NuGet:</strong> <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer" data-cta="encapsulate_nuget" data-location="proof_pillar_1">Encapsulate CLI</a> (132 unit tests) generated end-to-end from a single GitHub issue (<a href="https://github.com/grandua/Digital-Worker-Demo/issues/27" target="_blank" rel="noopener noreferrer">Issue #27</a> → <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" rel="noopener noreferrer">PR #29</a>) — and since Dec 17, 2026 it <strong>polices DigitalWorker's own C# output</strong> on every change.</li>
               <li><strong>2+ years without opening a debugger once</strong> — in our own production use, modular boundaries and high test coverage let AI isolate and fix every bug without us ever stepping through code (we only review high-level design and answer AI questions in chat/TODOs).</li>
-              <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI inference</strong> (from minimized rework, not $1,000/mo token brute force).</li>
+              <li><strong>Under 5% duplication</strong> · <strong>~$60/month in AI running cost (inference)</strong> (from minimized rework, not $1,000/mo token brute force).</li>
               <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
             </ul>
           </details>
           <details data-details-id="day_one_slower_upfront_planning_tdd_100_checks">
-            <summary><span class="dw-tag">Day-1 FAQ</span> "Wait — doesn't upfront planning, TDD, and a ~100-item review make Day One <em>slower</em>?"<span class="dw-chev"></span></summary>
-            <p>Only if you measure typing speed instead of <strong>shipping speed</strong>. In METR's controlled trial, experienced developers thought AI made them ~20% faster — it actually made them <strong>19% slower</strong>. Raw AI automates typing (the 1% that wasn't the bottleneck) and dumps the slow 99% onto <strong>your plate</strong> — hunting bad assumptions in messy code, re-prompting, and fixing regressions. DigitalWorker moves that work <strong>off your plate and onto the AI's plate</strong>. On clean/greenfield code you feel the pace immediately; on an already tangled repo, DW untangles it ticket by ticket without breaking what works.</p>
+            <summary><span class="dw-tag">Day-1 FAQ</span> "Wait — doesn't upfront planning, test-first development (TDD), and a ~100-item review make Day One <em>slower</em>?"<span class="dw-chev"></span></summary>
+            <p>Only if you measure typing speed instead of <strong>shipping speed</strong>. In METR's controlled trial, experienced developers thought AI made them ~20% faster — it actually made them <strong>19% slower</strong>. Raw AI automates typing (the 1% that wasn't the bottleneck) and dumps the slow 99% onto <strong>your plate</strong> — hunting bad assumptions in messy code, re-prompting, and fixing broken features (regressions). DigitalWorker moves that work <strong>off your plate and onto the AI's plate</strong>. On clean/brand-new code you feel the pace immediately; on an already tangled codebase, DigitalWorker untangles it ticket by ticket without breaking what works.</p>
             <details data-details-id="day_one_sub_upfront_planning">
               <summary>How does upfront planning save hours on Day One?<span class="dw-chev"></span></summary>
               <p>Without a plan, AI silently guesses wrong, writes 500 lines around those guesses, and leaves you doing code archaeology. Catching a bad decision in a <strong>1-minute plan</strong> beats spending hours untangling code and tests built on it.</p>
@@ -173,8 +170,8 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             </details>
           </details>
           <details data-details-id="loc_bloat_myth_not_measuring_boilerplate">
-            <summary><span class="dw-tag">LOC Myth</span> "Everyone knows AI bloats LOC — aren't you just measuring verbose boilerplate?"<span class="dw-chev"></span></summary>
-            <p>Yes — raw AI bloats code by <strong>2.3×</strong> compared to human code (<a href="https://arxiv.org/abs/2603.24755" target="_blank" rel="noopener noreferrer">SlopCodeBench</a>). That's why we never count raw drafts or rewrites: if AI rewrites a 100-line class five times and 80 clean lines survive, we count <strong>80</strong>. Our 530 lines/day is <strong>post-refactor, under-5%-duplication production code</strong> (including ~4,000 automated tests) running for real users.</p>
+            <summary><span class="dw-tag">Line-Count Myth</span> "Everyone knows AI bloats line counts (LOC) — aren't you just measuring verbose boilerplate?"<span class="dw-chev"></span></summary>
+            <p>Yes — raw AI bloats code by <strong>2.3×</strong> compared to human code (<a href="https://arxiv.org/abs/2603.24755" target="_blank" rel="noopener noreferrer">SlopCodeBench</a>). That's why we never count raw drafts or rewrites: if AI rewrites a 100-line class five times and 80 clean lines survive, we count <strong>80</strong>. Our 530 lines/day is <strong>post-cleanup, under-5%-duplication production code</strong> (including ~4,000 automated tests) running for real users.</p>
           </details>
         </div>
         <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" rel="noopener noreferrer"><strong>See full math, counting rules &amp; controlled studies →</strong></a></div>
@@ -209,7 +206,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="risk-col">
           <div class="risk-kicker">04 / ZERO-BREAKAGE SAFETY</div>
           <h4>Safety-Net Tests &amp; Reversible Releases</h4>
-          <p>Legacy code is locked down with automated safety-net tests (characterization tests) before refactoring — gradual side-by-side modernization (Strangler Fig), never a blind ground-up rewrite. Automated CI/CD syncs with versioned database migrations, and every change lands as an inspectable PR.</p>
+          <p>Legacy code is locked down with automated safety-net tests (characterization tests) before refactoring — gradual side-by-side modernization (Strangler Fig), never a blind ground-up rewrite. Automated build-and-release pipelines (CI/CD) sync with versioned database migrations, and every change lands as an inspectable pull request (PR).</p>
         </div>
         <div class="risk-col">
           <div class="risk-kicker">05 / ZERO-COST VERIFICATION</div>
@@ -265,7 +262,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <div class="or-name">From-Scratch (0-to-1) Builds &amp; Line-of-Business <code>.NET + TypeScript</code> Solutions</div>
           <div class="or-time">Milestone sprints</div>
         </div>
-        <div class="or-desc">Fast, low-risk new builds, <strong>architectural spikes, new-technology early versions (MVPs), and architectural blueprints</strong> built with clean boundaries where business rules live in one place (Clean Architecture, Rich Domain Models) and automated test-first development (TDD) so the codebase stays fast past month 3.</div>
+        <div class="or-desc">Fast, low-risk new builds, <strong>proof-of-concept spikes, early working versions (Minimum Viable Products / MVPs), and architectural blueprints</strong> built with clean boundaries where business rules live in one place (Clean Architecture, Rich Domain Models) and automated test-first development (TDD) so the codebase stays fast past month 3.</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
       <div class="offer-row">
@@ -273,7 +270,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <div class="or-name">AI Integration &amp; Agent Readiness Audit / Sprint</div>
           <div class="or-time">1–2 weeks</div>
         </div>
-        <div class="or-desc">AI tool integrations (Model Context Protocol / MCP), language and vision AI models (LLMs / VLMs), private document search (Retrieval-Augmented Generation / RAG), AI accuracy testing (LLM evals), hybrid low-cost processing (cents per document), guardrails, and tested code changes (PRs).</div>
+        <div class="or-desc">AI tool integrations (Model Context Protocol / MCP), large language models (LLMs) and vision AI models (VLMs), private document search (Retrieval-Augmented Generation / RAG), AI accuracy testing (evals), hybrid low-cost processing (cents per document), guardrails, and tested code changes (PRs).</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
 
@@ -311,13 +308,13 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
     <div class="band-box">
       <div class="eyebrow">04 · Alignment</div>
       <h2>Who We Work With &amp; How We Work</h2>
-      <p class="sec-sub">Our engineers embed directly with founders, CTOs, and end users — <strong>no layers of specs or intermediaries</strong> — translating technical trade-offs into plain English so business and engineering stay aligned.</p>
+      <p class="sec-sub">Our engineers embed directly with founders, Chief Technology Officers (CTOs), and end users — <strong>no layers of specs or intermediaries</strong> — translating technical trade-offs into plain English so business and engineering stay aligned.</p>
       <div class="fit-grid">
         <div class="fit-card fit-card--yes">
           <h4>✓ Best Fit For</h4>
           <ul>
-            <li>Funded founders, CTOs, VPs of Engineering, and financial/business-software (fintech / B2B) teams with real users or revenue who need <strong>from-scratch (0-to-1) <code>.NET + TypeScript</code> builds</strong>, <strong>AI-code or legacy rescues</strong>, or <strong>production AI integrations (MCP / RAG / LLMs)</strong> that must survive past 50K+ lines.</li>
-            <li><strong>Architectural spikes, new-technology minimum viable products (MVPs for AI / MCP / VLM / RAG feasibility), and architectural blueprints</strong> built as a clean foundation for what comes next.</li>
+            <li>Funded founders, CTOs, Vice Presidents (VPs) of Engineering, and financial or business-to-business (B2B) software teams with real users or revenue who need <strong>from-scratch (0-to-1) <code>.NET + TypeScript</code> builds</strong>, <strong>AI-code or legacy rescues</strong>, or <strong>production AI integrations (tool integrations, private document search, language models)</strong> that must survive past 50K+ lines.</li>
+            <li><strong>Proof-of-concept spikes, early working versions (MVPs for AI feasibility), and architectural blueprints</strong> built as a clean foundation for what comes next.</li>
             <li>Engineering teams looking for <strong>architecture diagnostics, modernization guidance, or practical coaching</strong> so your own developers own the system afterward.</li>
           </ul>
         </div>
@@ -351,7 +348,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <a href="https://agiledigitalworker.com/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge Underwriting Core Domain Model class diagram">
             <img src="https://agiledigitalworker.com/Sells-Sheet-Images/DigitalWorker-Agent/Class-Diagrams/underwriting-model-core-class-diagram.png" alt="Class diagram of underwriting Core Domain Objects generated by DigitalWorker instruction sets">
           </a>
-          <div class="vp-cap"><strong>Real shipped output (Underwriting Core Domain Model):</strong> data, associations, and business rules live together inside cohesive domain objects — zero anemic sprawl.</div>
+          <div class="vp-cap"><strong>Real shipped output (Underwriting Core Domain Model):</strong> data, associations, and business rules live together inside self-contained objects — no scattered data-only classes and tangled service scripts (anemic sprawl).</div>
         </div>
       </div>
       <p style="margin:18px 0 0; font-size:14.5px;"><a href="/portfolio/"><strong>Explore all 5 company case studies &amp; screenshots →</strong></a></p>
@@ -369,11 +366,11 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
       <div class="cap-list">
         <div class="cap-item">
           <h4>Database Structure Refactoring &amp; Zero-Downtime Migrations</h4>
-          <p>Splitting monolith databases, moving tables across databases, and running versioned, reversible database schema updates (<code>EF Core Code First</code> migrations).</p>
+          <p>Splitting large combined (monolith) databases, moving tables across databases, and running versioned, reversible database schema updates (<code>Entity Framework Core</code> code-first migrations).</p>
         </div>
         <div class="cap-item">
-          <h4>Testable High-Volume Data Pipelines (ETL), Data Warehousing &amp; Reporting (BI)</h4>
-          <p>Side-effect-free, unit-tested, refactoring-friendly data integration and interactive business reporting (<code>SQL Server</code>, <code>SSAS</code>, <code>Power BI</code>, <code>Tableau</code>) without manual denormalization bottlenecks.</p>
+          <h4>Testable High-Volume Data Pipelines (Extract, Transform, Load / ETL), Data Warehousing &amp; Business Reporting (BI)</h4>
+          <p>Side-effect-free, unit-tested, refactoring-friendly data integration and interactive business reporting (<code>SQL Server</code>, <code>SQL Server Analysis Services / SSAS</code>, <code>Power BI</code>, <code>Tableau</code>) without manual table-flattening bottlenecks.</p>
         </div>
         <div class="cap-item">
           <h4>Scaling Complexity Past 50K+ Lines</h4>
@@ -400,16 +397,16 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div>
           <div class="eyebrow">07 · About Agile Design llc</div>
           <h2>New York Engineering Firm &amp; AI Toolmaker</h2>
-          <p>Based in <strong>New York, NY</strong>, <strong>Agile Design llc</strong> grew out of hands-on agile software engineering for complex line-of-business, financial, and accounting systems. We pioneered strongly typed LINQ-to-OLAP querying with our open-source <strong>SSAS Entity Framework Provider</strong> — earning granted <strong>US Patent #9,355,143</strong>.</p>
+          <p>Based in <strong>New York, NY</strong>, <strong>Agile Design llc</strong> grew out of hands-on agile software engineering for complex line-of-business, financial, and accounting systems. We pioneered strongly typed database-style querying against multidimensional analytics cubes (LINQ to OLAP) with our open-source <strong>SQL Server Analysis Services (SSAS) Entity Framework Provider</strong> — earning granted <strong>US Patent #9,355,143</strong>.</p>
           <p>When AI coding arrived and started multiplying spaghetti code at machine speed, we turned the same engineering discipline into the <strong>DigitalWorker</strong> product line (DigitalWorker Agent, read-only DigitalWorker Reviewer, and Encapsulate CLI), which now powers both our own client delivery and self-serve teams on GitHub.</p>
           <h3 style="font-size:15.5px; margin:16px 0 8px;">What We Value</h3>
           <ul class="values-list">
             <li><strong>Clean structure is speed:</strong> Business rules live in one place behind clear boundaries — whether written by engineers or AI — so changes stay fast past 50K+ lines.</li>
             <li><strong>Audit first, not blind rewrites:</strong> Bounded diagnostics (<code>$950</code> / <code>$2,800</code>), safety-net tests, and incremental modernization — not open-ended retainers or risky ground-up restarts.</li>
-            <li><strong>Zero vendor lock-in &amp; honest trade-offs:</strong> Every diagnostic report and SOW is yours to keep; we show real PRs, live repos, and math instead of hype.</li>
+            <li><strong>Zero vendor lock-in &amp; honest trade-offs:</strong> Every diagnostic report and scope of work (SOW) is yours to keep; we show real pull requests, live code repositories, and math instead of hype.</li>
             <li><strong>Human judgment, AI execution:</strong> AI handles the heavy lifting under enforced checklists; experienced engineers steer design decisions and own the outcome.</li>
           </ul>
-          <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer">view leadership profile, CV &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
+          <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer">view leadership profile, resume (CV) &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
         </div>
         <div class="contact-card">
           <h3>Contact &amp; Quick Start</h3>
