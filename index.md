@@ -99,7 +99,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         </div>
         <div class="dw-card-cap"><strong>Watch: How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong><br>Why regular AI delivery speed is fake from the first draft, how slop starts taxing every review, refactor, and attempt to understand the code for humans and AI alike; how DigitalWorker Agent delivers tested Clean-Architecture PRs, and how read-only DigitalWorker Reviewer audits existing PRs · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer" data-cta="watch_intro_video_youtube" data-location="l0_video">Watch on YouTube →</a></div>
       </div>
-
       <blockquote class="dw-blockquote-primary" style="margin-bottom:0;">
         <p style="margin:0;"><strong>Raw AI makes every next change slower and more expensive.</strong> Left unguarded, <strong>even frontier models</strong> on max thinking <strong>default to anti-Agile, architecturally incompetent code. As the mess compounds, every month burns more tokens, more review, and more debugging time</strong> — in a peer-reviewed study of 39 production codebases, messy code carried <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#fn:5" target="_blank" rel="noopener noreferrer" data-cta="view_research_paper" data-location="proof_strip_callout"><strong>15× more defects</strong></a>. Don't take our word for it — <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#developers-keep-reporting-the-same-pattern" target="_blank" rel="noopener noreferrer" data-cta="read_discussion_threads" data-location="proof_strip_callout">read the developer threads →</a></p>
       </blockquote>
@@ -113,11 +112,9 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
     <div class="band-box">
       <div class="eyebrow">01 · Production-Rate Math &amp; Receipts</div>
       <h2>Is DigitalWorker Really 4–6× Faster Than Regular AI? Here Are the Receipts.</h2>
-
       <div class="dw-section-card" style="margin-bottom:0;">
         <div class="dw-card-title">How Is 4–6× Faster <em>to Ship</em> Even Possible? (Production Pace vs. Published AI Benchmarks)</div>
         <p><strong>4–6× faster <em>to ship</em> — not to type.</strong> AI already types 200–500 lines in 10–30 seconds (up to <strong>~360× faster</strong> than a human), yet controlled studies put real-world AI delivery between <strong>19% slower and 26% faster</strong> because <strong>99% of that typing speed vanishes into minute-10 cleanup, debugging, and re-prompting.</strong> Congratulations on automating the only part that wasn't the bottleneck. DigitalWorker doesn't type faster than Copilot or Codex — it just <strong>stops throwing away the 99%</strong>.</p>
-
         <div class="dw-table-wrap">
           <table>
             <thead>
@@ -146,7 +143,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             </tbody>
           </table>
         </div>
-
         <p><small>Modeled benchmark comparison — not a lab RCT. By month 5 at ~53K LOC the repo reached mature-project scale, so bracketing Cui et al. (+26%) and METR (−19% mature-repo) spans both early and mature AI benchmarks. <strong>Judge it on a clean module or greenfield ticket</strong> (~2 min setup, free trial, no card) — and compare <strong>your hands-on time to a mergeable PR</strong>, not first-draft typing speed.</small></p>
 
         <div class="dw-accordion-group">
@@ -160,7 +156,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
               <li><strong>Live 50K+ code walkthrough for skeptics:</strong> <a href="mailto:info@agiledigitalworker.com?subject=Live%2050K%2B%20Codebase%20Walkthrough">book a live video call</a> and we'll drive our private 50K+ line production codebase on screen.</li>
             </ul>
           </details>
-
           <details data-details-id="day_one_slower_upfront_planning_tdd_100_checks">
             <summary><span class="dw-tag">Day-1 FAQ</span> "Wait — doesn't upfront planning, TDD, and a ~100-item review make Day One <em>slower</em>?"<span class="dw-chev"></span></summary>
             <p>Only if you measure typing speed instead of <strong>shipping speed</strong>. In METR's controlled trial, experienced developers thought AI made them ~20% faster — it actually made them <strong>19% slower</strong>. Raw AI automates typing (the 1% that wasn't the bottleneck) and dumps the slow 99% onto <strong>your plate</strong> — hunting bad assumptions in messy code, re-prompting, and fixing regressions. DigitalWorker moves that work <strong>off your plate and onto the AI's plate</strong>. On clean/greenfield code you feel the pace immediately; on an already tangled repo, DW untangles it ticket by ticket without breaking what works.</p>
@@ -177,13 +172,11 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
               <p>Coding first and bolting on tests later creates untestable tangles, weak accidental coverage, and bugs dumped onto you and your users. Test-first drives <strong>clean, working code on pass one</strong>.</p>
             </details>
           </details>
-
           <details data-details-id="loc_bloat_myth_not_measuring_boilerplate">
             <summary><span class="dw-tag">LOC Myth</span> "Everyone knows AI bloats LOC — aren't you just measuring verbose boilerplate?"<span class="dw-chev"></span></summary>
             <p>Yes — raw AI bloats code by <strong>2.3×</strong> compared to human code (<a href="https://arxiv.org/abs/2603.24755" target="_blank" rel="noopener noreferrer">SlopCodeBench</a>). That's why we never count raw drafts or rewrites: if AI rewrites a 100-line class five times and 80 clean lines survive, we count <strong>80</strong>. Our 530 lines/day is <strong>post-refactor, under-5%-duplication production code</strong> (including ~4,000 automated tests) running for real users.</p>
           </details>
         </div>
-
         <div class="dw-card-cap"><a href="https://agiledigitalworker.com/Sell-Sheet-L1/#speed-math" target="_blank" rel="noopener noreferrer"><strong>See full math, counting rules &amp; controlled studies →</strong></a></div>
       </div>
     </div>
@@ -242,10 +235,8 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
       <div class="start-cue">
         <strong>Not sure where to start?</strong> Most clients start with the <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer">Free 15-min Scoping Call</a>, or jump straight into the <strong>$950 48-Hour Triage</strong> (100% credited toward any follow-on sprint).
       </div>
-
       <div class="offer-group">1. Fixed-Scope Diagnostics</div>
       <p class="offer-group-note">Both fixed diagnostics include <strong>three built-in protections</strong>: <strong>100% fee credit</strong> toward any follow-on sprint within 60 days, a <strong>portable findings report &amp; written scope of work (SOW) — yours to keep, zero vendor lock-in</strong>, and a <strong>scoped Actionability Refund Guarantee</strong> (see <a href="#reducing-your-risks">Reducing Your Risks</a>).</p>
-
       <div class="offer-row offer-row--featured">
         <div>
           <div class="or-name">48-Hour Single-Module AI Code &amp; Architecture Triage</div>
@@ -257,7 +248,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <a class="or-cta" href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer">Scope triage →</a>
         </div>
       </div>
-
       <div class="offer-row offer-row--featured">
         <div>
           <div class="or-name">5-Day AI-Codebase &amp; Architecture Diagnostic + 1 Live Pilot Fix</div>
@@ -269,9 +259,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <a class="or-cta" href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer">Scope diagnostic →</a>
         </div>
       </div>
-
       <div class="offer-group">2. Delivery, Modernization &amp; Advisory</div>
-
       <div class="offer-row">
         <div>
           <div class="or-name">From-Scratch (0-to-1) Builds &amp; Line-of-Business <code>.NET + TypeScript</code> Solutions</div>
@@ -280,7 +268,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="or-desc">Fast, low-risk new builds, <strong>architectural spikes, new-technology early versions (MVPs), and architectural blueprints</strong> built with clean boundaries where business rules live in one place (Clean Architecture, Rich Domain Models) and automated test-first development (TDD) so the codebase stays fast past month 3.</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
-
       <div class="offer-row">
         <div>
           <div class="or-name">AI Integration &amp; Agent Readiness Audit / Sprint</div>
@@ -298,7 +285,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="or-desc">Gradual side-by-side modernization (Strangler Fig), AI-code rescue, database structure refactoring, hands-on <code>.NET / TypeScript / AI</code> contract delivery, and practical architecture assessment &amp; team coaching.</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
-
       <div class="offer-row">
         <div>
           <div class="or-name">Agile &amp; Semi-Agile Software Process Organization (Kanban, eXtreme Programming / XP, Scrum)</div>
@@ -307,7 +293,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="or-desc">Setting up practical, low-ceremony delivery processes tailored to your team — Kanban flow, eXtreme Programming (XP) Agile engineering practices (test-first TDD, continuous refactoring, automated quality gates), or pragmatic Scrum / semi-Agile hybrids — synchronized with automated releases (CI/CD) and business priorities so engineering and leadership build real trust.</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
-
       <div class="offer-row">
         <div>
           <div class="or-name">DigitalWorker Agent / Reviewer Onboarding</div>
@@ -426,7 +411,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           </ul>
           <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer">view leadership profile, CV &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
         </div>
-
         <div class="contact-card">
           <h3>Contact &amp; Quick Start</h3>
           <div class="contact-row">
