@@ -100,8 +100,8 @@ permalink: /portfolio/digitalworker-agent/
           <div class="pf-cap"><strong>Just-Enough Upfront Class Design (§7.3):</strong> weighed polymorphism vs. rejected enum, dictionary, and mock-strategy options before editing a single line.</div>
         </div>
         <div class="pf-img-card">
-          <a href="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/bcjcrebjnfturhtnd3ye.webp" target="_blank" rel="noopener noreferrer">
-            <img src="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/bcjcrebjnfturhtnd3ye.webp" alt="Merged PR #29 delivered from single GitHub Issue #27 with 127/127 tests green" loading="lazy">
+          <a href="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/pk1rdlpik5qt1yz4p4em.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/pk1rdlpik5qt1yz4p4em.webp" alt="Merged PR #29 delivered from single GitHub Issue #27 with 127/127 tests green" loading="lazy">
           </a>
           <div class="pf-cap"><strong>Merged PR #29 from Single Issue #27:</strong> delivered Encapsulate CLI end-to-end with 127/127 tests green (now 132 unit tests + dogfooding PR #33).</div>
         </div>

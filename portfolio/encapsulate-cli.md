@@ -82,8 +82,8 @@ permalink: /portfolio/encapsulate-cli/
           <div class="pf-cap"><strong>Upfront Refactoring Plan (§7.3):</strong> DigitalWorker Agent weighed polymorphism vs. rejected enum, dictionary, and mock-strategy options before editing.</div>
         </div>
         <div class="pf-img-card">
-          <a href="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/rontwzxvvbp4xm2enapr.webp" target="_blank" rel="noopener noreferrer">
-            <img src="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/rontwzxvvbp4xm2enapr.webp" alt="Merged PR #29 delivered from single GitHub Issue #27 with 127/127 tests green" loading="lazy">
+          <a href="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/ym7yqfz1lpitbfbhtlqw.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_1200/ym7yqfz1lpitbfbhtlqw.webp" alt="Merged PR #29 delivered from single GitHub Issue #27 with 127/127 tests green" loading="lazy">
           </a>
           <div class="pf-cap"><strong>Merged PR #29 from Issue #27:</strong> delivered end-to-end with 127/127 tests green (now 132 unit tests + dogfooding PR #33).</div>
         </div>
