@@ -13,9 +13,9 @@ permalink: /portfolio/digitalworker-reviewer/
       <h1 class="hero-title">DigitalWorker Reviewer — <em>AI Pull Request Review</em></h1>
       <p class="hero-callout" style="max-width:760px;">Standalone read-only GitHub App built at Agile Design llc that catches architecture violations, procedural spaghetti, duplicated classes, and test gaps inline on existing PRs — with zero write access.</p>
       <div class="hero-actions">
-        <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Install DW Reviewer (Free Trial)</a>
-        <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Inspect Sample PR #16 →</a>
-        <a href="https://contra.com/p/kMF2WEsr-digital-worker-reviewer-ai-pull-request-review-to-remove-slop" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Also on Contra →</a>
+        <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" rel="noopener noreferrer" class="btn btn-pri" data-cta="install_reviewer" data-location="case_study_header">Install DW Reviewer (Free Trial)</a>
+        <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="jump_to_reviewer_setup" data-location="case_study_header">See Full DW Reviewer Guide →</a>
+        <a href="https://github.com/grandua/dw-public-reviews/pull/16" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="view_pr_16" data-location="case_study_header">Inspect Sample PR #16 →</a>
       </div>
     </div>
   </div>
@@ -103,9 +103,10 @@ permalink: /portfolio/digitalworker-reviewer/
       <h2>Want an Architecture Audit on Your Own PRs?</h2>
       <p style="color:#cbd5e1; max-width:720px; margin-bottom:18px;">Install read-only DW Reviewer in ~1 minute (free trial, no card), or book a fixed-scope engineer-led diagnostic ($950 / $2,800).</p>
       <div class="hero-actions" style="margin-bottom:0;">
-        <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Install DW Reviewer Free</a>
-        <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Book a Free 15-min Scoping Call</a>
+        <a href="https://github.com/apps/digitalworker-reviewer" target="_blank" rel="noopener noreferrer" class="btn btn-pri" data-cta="install_reviewer" data-location="case_study_bottom">Install DW Reviewer Free</a>
+        <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="book_scoping_call" data-location="case_study_bottom">Book a Free 15-min Scoping Call</a>
       </div>
+      <p style="margin:14px 0 0; font-size:13px; color:#cbd5e1;"><a href="https://contra.com/p/kMF2WEsr-digital-worker-reviewer-ai-pull-request-review-to-remove-slop" target="_blank" rel="noopener noreferrer" style="color:#cbd5e1;">View on Contra →</a></p>
     </div>
   </div>
 </section>

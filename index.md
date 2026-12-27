@@ -211,7 +211,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="risk-col">
           <div class="risk-kicker">05 / ZERO-COST VERIFICATION</div>
           <h4>Verify Before Sharing Private Code</h4>
-          <p>Inspect live <a href="https://github.com/grandua/Digital-Worker-Demo/pulls" target="_blank" rel="noopener noreferrer">DigitalWorker demo code reviews (PRs)</a>, run <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">Encapsulate CLI</a> locally on your own <code>.NET</code> code, try the read-only <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker Reviewer free trial</a>, or request private client references.</p>
+          <p>Inspect live <a href="https://github.com/grandua/Digital-Worker-Demo/pulls" target="_blank" rel="noopener noreferrer" data-cta="demo_repo" data-location="risks">DigitalWorker demo code reviews (PRs)</a>, run <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer" data-cta="encapsulate_nuget" data-location="risks">Encapsulate CLI</a> locally on your own <code>.NET</code> code, try the read-only <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" rel="noopener noreferrer" data-cta="jump_to_reviewer_setup" data-location="risks">DigitalWorker Reviewer free trial</a>, or request private client references.</p>
         </div>
         <div class="risk-col risk-col--muted">
           <div class="risk-kicker">06 / HONEST EXPECTATIONS</div>
@@ -273,7 +273,6 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
         <div class="or-desc">AI tool integrations (Model Context Protocol / MCP), large language models (LLMs) and vision AI models (VLMs), private document search (Retrieval-Augmented Generation / RAG), AI accuracy testing (evals), hybrid low-cost processing (cents per document), guardrails, and tested code changes (PRs).</div>
         <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
       </div>
-
       <div class="offer-row">
         <div>
           <div class="or-name">Legacy Rescue, Architecture Advisory &amp; Technical Leadership</div>
@@ -295,7 +294,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           <div class="or-name">DigitalWorker Agent / Reviewer Onboarding</div>
           <div class="or-time">Custom</div>
         </div>
-        <div class="or-desc">Turnkey repository setup, custom engineering rules, and first code-review (PR) architecture audit. <em>(Self-serve free trial, no card: <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a>)</em></div>
+        <div class="or-desc">Turnkey repository setup, custom engineering rules, and first code-review (PR) architecture audit. <em>(Self-serve free trial, no card: <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" rel="noopener noreferrer" data-cta="jump_to_agent_setup" data-location="services">Agent setup (~2 min)</a> · <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-reviewer" target="_blank" rel="noopener noreferrer" data-cta="jump_to_reviewer_setup" data-location="services">Reviewer setup (~1 min, read-only)</a>)</em></div>
         <div class="or-right"><div class="or-price or-price--sm">Contact</div></div>
       </div>
     </div>
@@ -406,7 +405,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
             <li><strong>Zero vendor lock-in &amp; honest trade-offs:</strong> Every diagnostic report and scope of work (SOW) is yours to keep; we show real pull requests, live code repositories, and math instead of hype.</li>
             <li><strong>Human judgment, AI execution:</strong> AI handles the heavy lifting under enforced checklists; experienced engineers steer design decisions and own the outcome.</li>
           </ul>
-          <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer">view leadership profile, resume (CV) &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
+          <p style="margin-bottom:0;"><strong>Leadership:</strong> Led by Founder &amp; Principal Architect Sergey Getmanets — <a href="https://sergey.agiledesignlab.com/" target="_blank" rel="noopener noreferrer" data-cta="view_founder_profile" data-location="about">view leadership profile, resume (CV) &amp; personal advisory at sergey.agiledesignlab.com →</a></p>
         </div>
         <div class="contact-card">
           <h3>Contact &amp; Quick Start</h3>
@@ -424,7 +423,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
           </div>
           <div class="contact-row">
             <span class="contact-lbl">Product Site</span>
-            <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com (Free Trial) →</a>
+            <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" data-cta="try_dw_free" data-location="contact">agiledigitalworker.com (Free Trial) →</a>
           </div>
         </div>
       </div>
@@ -440,7 +439,7 @@ description: Ship software 4–6× faster than regular AI — and keep pulling a
       <p style="color:#cbd5e1; max-width:720px; margin-bottom:18px;">Pick the fastest next step — book a free 15-minute scoping call, start a bounded diagnostic, or try DigitalWorker yourself with no card required.</p>
       <div class="hero-actions" style="margin-bottom:0;">
         <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Book a Free 15-min Scoping Call</a>
-        <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Try DigitalWorker Free</a>
+        <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="try_dw_free" data-location="bottom_cta">Try DigitalWorker Free</a>
       </div>
     </div>
   </div>

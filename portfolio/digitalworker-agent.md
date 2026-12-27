@@ -13,9 +13,8 @@ permalink: /portfolio/digitalworker-agent/
       <h1 class="hero-title">DigitalWorker Agent — <em>Ticket to Clean, Tested PR</em></h1>
       <p class="hero-callout" style="max-width:760px;">Built and operated at Agile Design llc to keep AI-assisted delivery 4–6× faster than regular AI from day one and past 50K+ lines — without drowning in cleanup.</p>
       <div class="hero-actions">
-        <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Try DigitalWorker Free (No Card)</a>
-        <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Inspect Live Demo PR #29 →</a>
-        <a href="https://contra.com/p/kvlEXZeZ-digital-worker-agent-ticket-to-clean-tested-pr" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Also on Contra →</a>
+        <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" rel="noopener noreferrer" class="btn btn-pri" data-cta="jump_to_agent_setup" data-location="case_study_header">Try DW Agent Free (No Card)</a>
+        <a href="https://github.com/grandua/Digital-Worker-Demo/pull/29" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="view_pr_29" data-location="case_study_header">Inspect Live Demo PR #29 →</a>
       </div>
     </div>
   </div>
@@ -133,9 +132,10 @@ permalink: /portfolio/digitalworker-agent/
       <h2>Try DigitalWorker Yourself — or Work With Us to Deliver With It</h2>
       <p style="color:#cbd5e1; max-width:720px; margin-bottom:18px;">~2-minute GitHub App setup with free trial (no card), or book a free 15-minute scoping call for done-for-you delivery.</p>
       <div class="hero-actions" style="margin-bottom:0;">
-        <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Try DigitalWorker Free</a>
-        <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-sec">Book a Free 15-min Scoping Call</a>
+        <a href="https://agiledigitalworker.com/Sell-Sheet-L1/#get-digitalworker-agent" target="_blank" rel="noopener noreferrer" class="btn btn-pri" data-cta="jump_to_agent_setup" data-location="case_study_bottom">Try DW Agent Free</a>
+        <a href="https://cal.com/digitalworker/scoping-call" target="_blank" rel="noopener noreferrer" class="btn btn-sec" data-cta="book_scoping_call" data-location="case_study_bottom">Book a Free 15-min Scoping Call</a>
       </div>
+      <p style="margin:14px 0 0; font-size:13px; color:#cbd5e1;"><a href="https://contra.com/p/kvlEXZeZ-digital-worker-agent-ticket-to-clean-tested-pr" target="_blank" rel="noopener noreferrer" style="color:#cbd5e1;">View on Contra →</a></p>
     </div>
   </div>
 </section>
